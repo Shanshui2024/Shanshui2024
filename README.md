@@ -1,7 +1,5 @@
 # Hi there 👋
-
 ![Short Intro](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2E97F7&width=435&lines=欢迎来到我的GitHub主页！;我已经十七周岁啦o(〃＾▽＾〃)o;一个Python小白！;我还在学习和进步~)
-
 ## 🚀 关于我
 
 - 🌱 我正在学习 **Python、C++、绘画、调色、CG动画、Blender、PR等等...**
@@ -25,8 +23,8 @@
 ## 📊 统计
 
 <div align="center">
-  <img height="180em" src="https://stats.shanshui.qzz.io/api?username=Shanshui2024&show_icons=true&theme=vue&include_all_commits=true&count_private=true&custom_title=山重水复的账号评级"/>
-  <img height="180em" src="https://stats.shanshui.qzz.io/api/wakatime?username=Shanshui2024&layout=compact&langs_count=8&theme=vue&custom_title=山重水复的Coding时间"/>
+  <img height="180em" src="https://stats.shanshui.qzz.io/api?username=Shanshui2024&show_icons=true&theme=vue&include_all_commits=true&count_private=true&custom_title=账号评级"/>
+  <img height="180em" src="https://stats.shanshui.qzz.io/api/wakatime?username=Shanshui2024&layout=compact&langs_count=8&theme=vue&custom_title=山水的Coding时间"/>
 </div>
 
 ## 🔥 我的项目
