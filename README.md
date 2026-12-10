@@ -3,9 +3,9 @@
 ## 🚀 关于我
 
 - 🌱 我正在学习 **Python、C++、绘画、调色、CG动画、Blender、PR等等...**
-- 💬 可以问我关于 **Python**或之类的我所喜欢的
-- 📫 如何联系我：**3381734705@qq.com**
-- ⚡ 有趣的事实：**bro有点偏图灵派了（？**
+- 💬 可以问我关于 **编程**或任何我所喜欢的事
+- 📫 如何联系我：**shanshui@shanshui.site**
+- ⚡ More：**有时候觉得自己有点偏图灵派（？**
 
 ## 🛠️ 技术栈
 
@@ -43,7 +43,7 @@
 [![个人博客](https://img.shields.io/badge/-个人博客-181717?style=flat-square&logo=next.js&logoColor=white)](https://blog.shanshui.site)
 
 ## ❤️ 赞助
-<a href="https://ifdian.net/a/SPR-Community"><img width="180" src="https://pic1.afdiancdn.com/static/img/welcome/button-sponsorme.png" alt=""></a>
+<a href="https://ifdian.net/a/SPR-Community"><img width="160" src="https://pic1.afdiancdn.com/static/img/welcome/button-sponsorme.png" alt=""></a>
 
 
 ---
