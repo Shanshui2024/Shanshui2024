@@ -1,5 +1,5 @@
 # Hi there 👋
-![Short Intro](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2E97F7&width=435&lines=欢迎来到我的GitHub主页！;我已经十七周岁啦o(〃＾▽＾〃)o;一个Python小白！;我还在学习和进步~)
+![Short Intro](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2E97F7&width=435&lines=欢迎来到我的GitHub主页！;我已经十八周岁啦o(〃＾▽＾〃)o;一个Python小白！;我还在学习和进步~)
 ## 🚀 关于我
 
 - 🌱 我正在学习 **Python、C++、绘画、调色、CG动画、Blender、PR等等...**
