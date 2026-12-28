@@ -33,7 +33,7 @@
 |----------|------|--------|
 | [AxTBot](https://github.com/AxT-Team/AxTBot) | 基于QQ官方API开发的AxTBot | Python, FastAPI |
 | [HomePage](https://github.com/Shanshui2024/Site-HomePage) | 一个由AI生成的个人主页 | Next.js, React, TypeScript, Tailwind CSS |
-| [Shirone Studio](https://github.com/Shanshui2024/ShironeStudio) | 另一个由AI生成的博客管理系统 | Next.js, TypeScript, Tailwind CSS |
+| [Shirone Studio](https://github.com/Shanshui2024/ShironecStudio) | 另一个由AI生成的博客管理系统 | Next.js, TypeScript, Tailwind CSS |
 
 ## 🌐 联系我
 
